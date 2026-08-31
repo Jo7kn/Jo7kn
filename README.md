@@ -75,7 +75,7 @@ The project focuses on an **evidence-first approach**, combining real-time detec
 
 <div align="center">
 
-### 🛡️ [Visit ShieldPlay](https://shieldplay.com)
+### 🛡️ [Visit ShieldPlay](https://shieldplay.it)
 
 **Real-time protection. Evidence-first detection.**
 
